@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contribute and join | E-CHAMBER</title>
+  <meta name="description" content="Send your work or apply to moderate E-CHAMBER.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contribute">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <div class="wrap page-head">
+      <h1>Contribute and join</h1>
+      <p>Everything is sent by email and approved by a moderator before publication.</p>
+    </div>
+
+    <section class="wrap two">
+      <div class="prose">
+        <h2>Send your work</h2>
+        <p>We welcome articles, reading reports, student projects, essays on media topics and tips for other students, from Morocco and abroad.</p>
+        <ol>
+          <li>Fill in the form. It opens a ready-written email in your mail app.</li>
+          <li>Attach your file (Word or PDF), then press send.</li>
+          <li>A moderator reads it and may suggest edits.</li>
+          <li>Once approved, it appears in the archive under your name.</li>
+        </ol>
+        <p>Send only work that is your own or that you have permission to share, and cite your sources.</p>
+        <p>Email: <a class="mail" data-mail></a></p>
+      </div>
+      <form class="paper" data-form="Contribution">
+        <label>Your name <input name="Name" required autocomplete="name"></label>
+        <label>University and country <input name="University and country" required></label>
+        <label>Type of work
+          <select name="Type">
+            <option>Academic article</option><option>Reading report</option><option>Student project</option><option>Topic article</option><option>Tip for students</option>
+          </select>
+        </label>
+        <label>Title <input name="Title" required></label>
+        <label>Short summary <textarea name="Summary" rows="4" required></textarea></label>
+        <button class="btn" type="submit">Prepare email</button>
+        <p class="status" role="status"></p>
+      </form>
+    </section>
+
+    <section class="wrap two" id="moderators">
+      <div class="prose">
+        <h2>Become a moderator</h2>
+        <p>Moderators are volunteers. A few hours a month makes a real difference.</p>
+        <dl>
+          <dt>Submissions editor</dt><dd>Reads contributions, checks citations and gives kind, clear feedback.</dd>
+          <dt>Archive keeper</dt><dd>Publishes approved work and keeps sections and links tidy.</dd>
+          <dt>Community and outreach</dt><dd>Invites contributors, including alumni, researchers and international students.</dd>
+          <dt>Web helper</dt><dd>Maintains the HTML, CSS and JavaScript of the site.</dd>
+        </dl>
+      </div>
+      <form class="paper" data-form="Moderator application">
+        <label>Your name <input name="Name" required autocomplete="name"></label>
+        <label>Programme and year <input name="Programme and year" required></label>
+        <label>Role
+          <select name="Role"><option>Submissions editor</option><option>Archive keeper</option><option>Community and outreach</option><option>Web helper</option></select>
+        </label>
+        <label>Languages you can review <input name="Languages" placeholder="Arabic, French, English…" required></label>
+        <label>Why would you like to help? <textarea name="Motivation" rows="4" required></textarea></label>
+        <button class="btn" type="submit">Prepare email</button>
+        <p class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
